@@ -357,5 +357,3 @@ Villes acceptées : `Paris`, `Lyon`, `Bordeaux`, `Lille`, `Toulouse`
 
 ---
 
-> Tu as maintenant un système ML complet en production : **dataset → pipeline → entraînement → sauvegarde → FastAPI avec Swagger**.
-> La même architecture tourne dans des startups et grandes entreprises — la seule différence c'est la taille du cluster Spark (`yarn` au lieu de `local[*]`).
